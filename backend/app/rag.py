@@ -10,13 +10,10 @@ from app.config import (
     CHUNK_OVERLAP,
     CHUNK_SIZE,
     COLLECTION_NAME,
-    EMBEDDING_MODEL,
     TOP_K,
 )
 
-_embedding_fn = embedding_functions.SentenceTransformerEmbeddingFunction(
-    model_name=EMBEDDING_MODEL
-)
+_embedding_fn = embedding_functions.DefaultEmbeddingFunction()
 _client = chromadb.PersistentClient(path=CHROMA_PERSIST_DIR)
 _collection = _client.get_or_create_collection(
     name=COLLECTION_NAME, embedding_function=_embedding_fn

@@ -3,7 +3,6 @@ uvicorn[standard]
 python-multipart
 pypdf
 chromadb
-sentence-transformers
 anthropic
 python-dotenv
 pydantic

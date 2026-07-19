@@ -41,7 +41,7 @@ Built to demonstrate an end-to-end applied GenAI skill set:
 | ---------- | ---------------------------------------------------- |
 | Frontend   | React 19, TypeScript, Vite, Tailwind CSS 4           |
 | Backend    | FastAPI, Python 3.12                                  |
-| Embeddings | `sentence-transformers` (`all-MiniLM-L6-v2`, local, free) |
+| Embeddings | ChromaDB's built-in ONNX MiniLM embedder (local, free, no PyTorch) |
 | Vector DB  | ChromaDB (persistent local store)                     |
 | LLM        | Claude (Anthropic API)                                |
 | PDF parsing| pypdf                                                 |
