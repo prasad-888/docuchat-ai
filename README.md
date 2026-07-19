@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-# docuchat-ai
-=======
+
 # DocuChat AI
 
 A retrieval-augmented generation (RAG) assistant that answers questions about your own PDF documents, with inline citations back to the exact page they came from.
@@ -136,4 +134,4 @@ For a single always-on demo (e.g. a VPS or Fly.io app), run both via `docker-com
 - Stream Claude's response token-by-token instead of waiting for the full answer
 - Add per-user sessions/auth so documents aren't shared globally
 - Support additional file types (docx, txt, markdown)
->>>>>>> 83023dc (Initial commit: DocuChat AI)
+
